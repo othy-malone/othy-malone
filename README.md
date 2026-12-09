@@ -19,6 +19,8 @@
 
 **[KUSH GO](https://github.com/othy-malone/kush-go-storefront)**: online storefront and admin panel for a drinks delivery service in Juba. Customers browse by category, build a cart and check out, and the order goes to the shop on WhatsApp. Next.js 16, React 19, Prisma and PostgreSQL, hosted on Render with a Neon database.
 
+**[Junub-Adik Ticket](https://github.com/othy-malone/junub-adik-ticket)**: event ticketing paid with M-Pesa. Customers approve an M-Pesa prompt and get QR tickets on screen and by SMS; gate staff scan them with their own phones, and each code gets in only once, even when two phones scan it at the same moment. TypeScript on Node 24 with Hono and SQLite, with a payment simulator for testing without moving money.
+
 Most of my client work is private. Get in touch to see more.
 
 #### Tech I work with
@@ -29,6 +31,7 @@ Most of my client work is private. Get in touch to see more.
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?logo=hono&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
