@@ -1,21 +1,21 @@
 ### Hi, I'm Pothy
 
-**Full-stack developer.** I build the software that runs a business, and the websites that help customers find it.
+**Full-stack developer.** I build software for businesses: the apps and systems that run them, and the websites that help customers find them.
 
 #### What I build
 
-- **Business systems:** point-of-sale, ordering, payments, inventory, staff accounts and reporting, built to keep working offline and to survive a busy day.
-- **Web and mobile apps:** booking, delivery and service platforms, from the database to the screens customers use.
+- **Web and mobile apps:** booking, delivery, service and community platforms, from the database to the screens customers use.
+- **Business systems:** sales, payments, inventory, staff and reporting tools, built to keep working offline and to survive a busy day.
 - **Websites and SEO:** fast, search-friendly sites with technical SEO (page speed, structured data, metadata, indexing) so a business shows up when people search for it.
 
 #### How I work
 
 - I care about the unglamorous parts: data integrity, safe migrations, backups, tested releases and a clean rollback path.
-- My systems run in real businesses every day, so reliability comes first.
+- My software runs in real businesses every day, so reliability comes first.
 
-#### Featured open-source project
+#### Proof of work
 
-**[Bit Bladi POS](https://github.com/othy-malone/bit-bladi-desktop)**: a restaurant POS in daily use, shipped as a self-contained Windows app. React, Express, Prisma and Tauri, with ESC/POS printing, split payments, inventory, 600+ automated tests and CI on every push.
+**[Bit Bladi POS](https://github.com/othy-malone/bit-bladi-desktop)**, open source: the point-of-sale system a restaurant uses every day, shipped as a self-contained Windows app. React, Express, Prisma and Tauri, with ESC/POS printing, split payments, inventory, 600+ automated tests and CI on every push.
 
 Most of my client work is private. Get in touch to see more.
 
