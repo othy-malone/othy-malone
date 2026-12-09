@@ -17,6 +17,8 @@
 
 **[Bit Bladi POS](https://github.com/othy-malone/bit-bladi-desktop)**, open source: the point-of-sale system a restaurant uses every day, shipped as a self-contained Windows app. React, Express, Prisma and Tauri, with ESC/POS printing, split payments, inventory, 600+ automated tests and CI on every push.
 
+**[KUSH GO](https://github.com/othy-malone/kush-go-storefront)**: online storefront and admin panel for a drinks delivery service in Juba. Customers browse by category, build a cart and check out, and the order goes to the shop on WhatsApp. Next.js 16, React 19, Prisma and PostgreSQL, hosted on Render with a Neon database.
+
 Most of my client work is private. Get in touch to see more.
 
 #### Tech I work with
@@ -26,6 +28,7 @@ Most of my client work is private. Get in touch to see more.
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
