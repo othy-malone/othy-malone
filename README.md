@@ -1,10 +1,10 @@
-### Hi, I'm Pothy 👋
+### Hi, I'm Pothy
 
 **Full-stack developer.** I build offline-first point-of-sale and business systems for real shops and restaurants, from the database schema to the Windows installer on the counter PC.
 
-- 🍽️ My POS runs service every day at a restaurant: orders, kitchen tickets, split payments, stock and end-of-day reports.
-- 🧱 I care about the unglamorous parts: data integrity, safe migrations, backups, tested releases and a clean rollback path.
-- 📶 Offline-first by default: nothing a shop needs to trade should depend on the internet.
+- My POS runs service every day at a restaurant: orders, kitchen tickets, split payments, stock and end-of-day reports.
+- I care about the unglamorous parts: data integrity, safe migrations, backups, tested releases and a clean rollback path.
+- Offline-first by default: nothing a shop needs to trade should depend on the internet.
 
 #### Featured project
 
@@ -31,4 +31,4 @@
 
 #### Get in touch
 
-📫 [darbetpoth@gmail.com](mailto:darbetpoth@gmail.com)
+[darbetpoth@gmail.com](mailto:darbetpoth@gmail.com)
