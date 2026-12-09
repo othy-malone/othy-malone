@@ -21,8 +21,6 @@
 
 **[Junub-Adik Ticket](https://github.com/othy-malone/junub-adik-ticket)**: event ticketing paid with M-Pesa. Customers approve an M-Pesa prompt and get QR tickets on screen and by SMS; gate staff scan them with their own phones, and each code gets in only once, even when two phones scan it at the same moment. TypeScript on Node 24 with Hono and SQLite, with a payment simulator for testing without moving money.
 
-<a href="https://github.com/othy-malone/junub-adik-ticket"><img src="https://raw.githubusercontent.com/othy-malone/junub-adik-ticket/main/docs/screenshots/home-video.jpg" alt="Junub-Adik Ticket home page with the event video" width="640"></a>
-
 Most of my client work is private. Get in touch to see more.
 
 #### Tech I work with
